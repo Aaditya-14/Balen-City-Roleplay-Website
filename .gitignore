@@ -1,0 +1,50 @@
+# .gitignore - Files to exclude from version control
+
+# Configuration files with sensitive data
+config.php
+db.php
+
+# Environment variables
+.env
+.env.local
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+error_log
+
+# Uploads (optional - comment out if you want to track uploads)
+uploads/items/*.jpg
+uploads/items/*.jpeg
+uploads/items/*.png
+uploads/items/*.gif
+uploads/items/*.webp
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Node modules (if using npm in future)
+node_modules/
+package-lock.json
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Database dumps
+*.sql
+*.sqlite

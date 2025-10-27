@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Falling Words Game</title>
+    <!-- Link to external CSS file for styling -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Main game container -->
+    <div class="game-container">
+      <!-- Header section: displays timer, score, and lives -->
+      <div class="header">
+        <!-- Timer display: shows remaining time in seconds -->
+        <div class="timer">Time: <span id="time">60</span>s</div>
+
+        <!-- Score display: shows current score -->
+        <div class="score">Score: <span id="score">0</span></div>
+
+        <!-- Lives display: shows remaining lives (only 1 in this game) -->
+        <div class="lives">Lives: <span id="lives">1</span></div>
+      </div>
+
+      <!-- Game area: where falling words appear (populated dynamically by JS) -->
+      <div id="game-area"></div>
+
+      <!-- Input container: holds the text input field -->
+      <div class="input-container">
+        <!-- Text input: player types words here -->
+        <input
+          type="text"
+          id="word-input"
+          placeholder="Type the falling words..."
+          autocomplete="off"
+          disabled
+        />
+      </div>
+
+      <!-- Game over screen: shown when game ends (hidden by default) -->
+      <div id="game-over" class="hidden">
+        <div class="game-over-content">
+          <!-- Result icon: trophy for win, skull for loss (set by JS) -->
+          <div class="result-icon" id="result-icon">🏆</div>
+
+          <!-- Result message: "Victory!" or "Game Over!" (set by JS) -->
+          <h2 id="result-message"></h2>
+
+          <!-- Final score display box -->
+          <div class="score-display">
+            <span class="score-label">Final Score</span>
+            <!-- Final score value (set by JS) -->
+            <span class="score-value" id="final-score"></span>
+          </div>
+
+          <!-- Game locked message -->
+          <div class="game-locked-message">
+            <p style="color: #00f0ff; font-size: 1.2rem; margin-top: 20px">
+              🔒 Game session complete. All mini games are now locked for 24
+              hours.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Start button: begins the game (shown initially) -->
+      <button id="start-btn">Start Game</button>
+    </div>
+
+    <!-- Link to external JavaScript files -->
+    <script src="../game-completion.js?v=3.1"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

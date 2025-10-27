@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whitelisted Job Application</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="homePage" class="page active">
+        <h1>Whitelisted Job Application</h1>
+        <p>Choose your application type</p>
+        <div class="home-grid">
+          <div class="home-card" onclick="showDepartments()">
+            <div class="card-icon">👮</div>
+            <h3>Department Application</h3>
+            <p>Apply for PD, EMS, or DOJ</p>
+          </div>
+          <div class="home-card" onclick="showDualCharacterForm()">
+            <div class="card-icon">🎭</div>
+            <h3>Dual Character Request</h3>
+            <p>Request a second character</p>
+          </div>
+        </div>
+        <a href="../home.html" class="btn-back"> Back </a>
+      </div>
+
+      <div id="departmentPage" class="page">
+        <h1>Select Department</h1>
+        <div class="department-grid">
+          <button class="dept-btn" onclick="selectDepartment('PD')">
+            <span class="icon">🚓</span>
+            <span>Police Department</span>
+          </button>
+          <button class="dept-btn" onclick="selectDepartment('EMS')">
+            <span class="icon">🚑</span>
+            <span>Emergency Medical Services</span>
+          </button>
+          <button class="dept-btn" onclick="selectDepartment('DOJ')">
+            <span class="icon">⚖️</span>
+            <span>Department of Justice</span>
+          </button>
+        </div>
+        <button class="btn-back" onclick="showHome()">Back</button>
+      </div>
+
+      <div id="formPage" class="page">
+        <h1 id="formTitle">Application Form</h1>
+        <form id="applicationForm">
+          <div id="formContent"></div>
+          <div class="form-actions">
+            <button type="button" class="btn-back" onclick="showDepartments()">
+              Back
+            </button>
+            <button type="submit" class="btn">Submit Application</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="dualCharacterPage" class="page">
+        <h1>🎭 Dual Character Request</h1>
+        <form id="dualCharacterForm">
+          <div id="dualFormContent"></div>
+          <div class="form-actions">
+            <button type="button" class="btn-back" onclick="showHome()">
+              Back
+            </button>
+            <button type="submit" class="btn">Submit Request</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="successPage" class="page">
+        <div class="success-content">
+          <div class="success-icon">✓</div>
+          <h1>Application Submitted!</h1>
+          <p>
+            Your application has been successfully submitted to the department.
+          </p>
+          <button class="btn" onclick="showHome()">
+            Submit Another Application
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
